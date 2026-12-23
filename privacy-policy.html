@@ -13,7 +13,7 @@ nav{margin-bottom:24px;font-size:.95rem}
 </style></head><body>
 <nav><a href="index.html">PrivLedger</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Conditions</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">PrivLedger · Version 2 · Effective 18 December 2026</p>
+<p class="meta">PrivLedger · Version 3 · Effective 23 December 2026</p>
 <p>This Privacy Policy explains what personal data PrivLedger handles, where it is kept, and the rights you have. It is published in accordance with the Digital Personal Data Protection Act, 2023 (&quot;DPDP Act&quot;) and the Digital Personal Data Protection Rules, 2025, the Information Technology Act, 2000 and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, and Google Play's User Data policy.</p>
 <h2>1. Who we are</h2>
 <p>PrivLedger (&quot;the App&quot;) is developed and published by Soujas Kiran Mane, an individual developer based in India (&quot;we&quot;, &quot;us&quot;). For the purposes of the DPDP Act, we are the Data Fiduciary for any personal data we process. As explained below, the App is designed so that we do not receive your ledger data at all.</p>
@@ -37,20 +37,20 @@ nav{margin-bottom:24px;font-size:.95rem}
 <li>App settings: theme, app-lock on/off, your app-lock PIN (stored only as a salted one-way hash, never in plain text), whether biometric unlock is on, and whether you have accepted these terms.</li>
 </ul>
 <p>Income and transaction records are financial information, which is treated as sensitive personal data under the 2011 Rules. This data never leaves your device unless you choose to export, back up or share it (section 6). We cannot see, access or recover it.</p>
-<p>Android's automatic cloud backup is turned off for the App, so this data is not copied to your Google account.</p>
+<p>Android's automatic cloud backup is turned off for the App, so this data is not copied to your Google account. On Windows the App keeps its data in your user account's app-data folder and does not upload it anywhere.</p>
 <h2>4. Device permissions</h2>
 <ul>
 <li>Camera: used only when you scan a QR code or take a profile photo. Camera images are processed on your device and are not uploaded by the App.</li>
-<li>Biometrics (fingerprint / face): used only if you turn on biometric unlock. Verification is performed by Android; the App receives only a success or failure result and never has access to your biometric data.</li>
-<li>Notifications: used only to show settle-up reminders that you set. Reminders are scheduled on your device by Android; nothing is sent to a server. You can turn notifications off at any time in your phone's settings.</li>
+<li>Biometrics (fingerprint / face): used only if you turn on biometric unlock. Verification is performed by Android or by Windows Hello; the App receives only a success or failure result and never has access to your biometric data.</li>
+<li>Notifications: used only to show settle-up reminders that you set. Reminders are scheduled on your device by Android, or shown by the App itself while it is open on Windows; nothing is sent to a server. You can turn notifications off at any time in your device's settings.</li>
 <li>Internet: used only to download the App's font (section 5).</li>
 </ul>
-<p>To pick a profile photo or a file to import, the App uses Android's system photo and file pickers, so it does not request access to your photo library or storage. You only share the single item you choose.</p>
+<p>To pick a profile photo or a file to import, the App uses the system's photo and file pickers, so it does not request access to your photo library or storage. You only share the single item you choose.</p>
 <h2>5. Third-party components</h2>
 <ul>
 <li>Google Fonts: the first time the App runs, it downloads the &quot;Plus Jakarta Sans&quot; font from Google's servers. Like any web request, this reveals your IP address and basic device information to Google. None of your ledger data is sent. Google's handling is governed by the Google Privacy Policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</li>
-<li>Google ML Kit (QR scanning): QR codes are decoded on your device. Google's ML Kit library may send diagnostic and usage metrics (such as device model, app version and performance information) to Google to maintain and improve the library. It does not send camera images or the contents of scanned QR codes.</li>
-<li>Android share sheet and file picker: when you export or share, you choose the destination app (for example email, WhatsApp or Google Drive). From that point the file is handled under that app's own privacy policy.</li>
+<li>Google ML Kit (QR scanning, Android only): QR codes are decoded on your device. Google's ML Kit library may send diagnostic and usage metrics (such as device model, app version and performance information) to Google to maintain and improve the library. It does not send camera images or the contents of scanned QR codes.</li>
+<li>Share sheet and file picker: when you export or share, you choose the destination app (for example email, WhatsApp or Google Drive). From that point the file is handled under that app's own privacy policy.</li>
 </ul>
 <h2>6. Exports, backups and QR codes</h2>
 <p>You can export a person's ledger as a PDF or Excel file, export a full backup as a JSON file, or show a QR code containing ledger data. These files and QR codes are NOT encrypted. Anyone who gets the file or scans the code can read the data in it. Please store and share them carefully, and delete copies you no longer need.</p>
@@ -63,7 +63,7 @@ nav{margin-bottom:24px;font-size:.95rem}
 <h2>9. Children</h2>
 <p>The App is intended only for people aged 18 and over, and you must confirm you are 18 or older before using it. We do not knowingly process the personal data of children as defined in the DPDP Act. If you believe a child is using the App, please uninstall it from their device.</p>
 <h2>10. Retention and deletion</h2>
-<p>Your data stays on your device until you delete it. You can erase everything at any time with Edit Profile → Delete All Data. That permanently removes your profile, people, transactions, PIN and settings from the App. Uninstalling the App also removes its data from your device. Files you have exported or shared are outside the App and must be deleted separately.</p>
+<p>Your data stays on your device until you delete it. You can erase everything at any time with Edit Profile → Delete All Data. That permanently removes your profile, people, transactions, PIN and settings from the App. Uninstalling the App also removes its data from an Android device. On Windows, use Delete All Data before you remove the App, because deleting the program does not delete its data folder. Files you have exported or shared are outside the App and must be deleted separately.</p>
 <h2>11. Your rights</h2>
 <p>Under the DPDP Act you have the right to:</p>
 <ul>
@@ -75,7 +75,7 @@ nav{margin-bottom:24px;font-size:.95rem}
 </ul>
 <p>Because your data is held only on your device, you can exercise most of these rights directly in the App. You can view all records, edit your profile and entries, or use Delete All Data. To withdraw consent, use Delete All Data and uninstall the App. Withdrawal does not affect processing that took place before it. For anything else, contact us (section 15).</p>
 <h2>12. Security</h2>
-<p>Your data is kept in the App's private storage, which Android isolates from other apps. You can add a PIN and biometric lock that also re-locks the App after it has been in the background. No method of storage is completely secure. Please protect your device with a screen lock, keep it updated, and take care with exported files.</p>
+<p>Your data is kept in the App's private storage. Android isolates this storage from other apps. On Windows it is protected by your Windows user account, but other programs you run under that account could read it, so use a Windows password and keep your PC free of untrusted software. You can add a PIN and biometric lock that also re-locks the App after it has been in the background. No method of storage is completely secure. Please protect your device with a screen lock, keep it updated, and take care with exported files.</p>
 <h2>13. Transfers outside India</h2>
 <p>We do not transfer your data anywhere. The Google services described in section 5 may process limited technical data on servers outside India, as permitted under section 16 of the DPDP Act.</p>
 <h2>14. Changes to this policy</h2>
